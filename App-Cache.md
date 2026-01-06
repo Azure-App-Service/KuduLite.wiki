@@ -15,6 +15,7 @@ With this feature, each app instance (or VM in the App Service plan) gets it's o
 * You need to set the app setting `WEBSITES_ENABLE_APP_CACHE=true`.
 * After setting this app setting, you will need to do a new deployment in order for the build artifacts to be available to AppCache.
 * Browse to your app.
+* **Important**: App Cache does not work with Java applications (Java SE or Tomcat "codeless" options). This option is unsupported. Java deployments do not use Oryx, which is what App Cache relies on for proper build functionality.
 
 ## Workflow
 
